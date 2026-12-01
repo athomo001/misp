@@ -1,5 +1,7 @@
 # Guía de Instalación de MISP (Malware Information Sharing Platform)
 
+<a href="https://github.com/sponsors/athomo001"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor en GitHub Sponsors" /></a>
+
 Este script automatiza la instalación de MISP 2.5 en Ubuntu 24.04 LTS. Fue traducido y mejorado  auspiciado por  cybeersecurity.
 
 ## Requisitos Previos
